@@ -12,7 +12,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
 
 
 PROMPT = (
-    "Solve the question step by step as short as possible and give a final answer.\n"
+    "Solve the question step by step and give a final answer.\n"
     "Question: {question}\nAnswer:"
 )
 

@@ -125,7 +125,7 @@ print(records[0]["question"])
 The common prompt is:
 
 ```text
-Solve the question step by step as short as possible and give a final answer.
+Solve the question step by step and give a final answer.
 Question: {question}
 Answer:
 ```
