@@ -14,7 +14,8 @@ OMath is a mathematical reasoning dataset composed of word problems, step-by-ste
 
 | Metric | Value |
 | --- | --- |
-| Number of records | 3,210 |
+| Number of records | 3,208 |
+| Retained seed problems | 34 |
 | File size | Approximately 1.2 MB |
 | Record format | JSON object |
 
@@ -54,12 +55,16 @@ When using exact-match scoring, normalize whitespace and numeric formatting wher
 - Reasoning traces should be treated as dataset annotations and may require manual or automated validation depending on the use case.
 - Some records may contain approximate decimal values or alternate formatting in the reasoning process.
 - The final answer is stored as text, so downstream systems should apply task-appropriate normalization before scoring.
+- The author manually reviewed generated records and checked their answers before inclusion.
+- Available web provenance for the seed problems is provided in
+  `supplement/Supplemental_Table_S1_Data_Provenance.pdf`.
 
 ## Limitations
 
 - The dataset is focused on arithmetic-style word problems and does not represent the full range of mathematical reasoning tasks.
 - The repository does not currently include train/validation/test splits.
-- The repository does not currently include provenance metadata for each individual item.
+- The final expanded records do not contain one-to-one source URLs because most
+  are GPT-4o-assisted variants rather than verbatim copies of seed problems.
 
 ## Suggested Citation
 
